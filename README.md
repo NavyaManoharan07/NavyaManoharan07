@@ -1,192 +1,210 @@
-
-<!-- =====================================================
-     NAVYA MANOHARAN | GITHUB PROFILE README
-     Modern Dark Developer Theme
-====================================================== -->
+ <!-- Profile README for NavyaManoharan07 -->
 
 <div align="center">
 
-# Hi there, I'm Navya Manoharan 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:064e3b,100:10b981&height=200&section=header&text=NAVYA%20MANOHARAN&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20%26%20Full%20Stack%20Enthusiast&descAlignY=60&descSize=16" width="100%" />
 
-### Software Developer | AI & Full Stack Development Enthusiast
-
-Building practical applications, exploring AI technologies,
-and turning ideas into meaningful solutions.
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=00F7A5&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;AI+%26+GenAI+Enthusiast;Problem+Solver;Always+Learning+Something+New!" alt="Typing SVG" />
+<a href="https://github.com/NavyaManoharan07">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Applications;Exploring+AI+%26+Emerging+Technologies;Learning+%7C+Building+%7C+Growing" />
+</a>
 
 <br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/NavyaManoharan07?style=for-the-badge&color=00C896&labelColor=111111)](https://github.com/NavyaManoharan07)
-[![GitHub stars](https://img.shields.io/github/stars/NavyaManoharan07?style=for-the-badge&color=00C896&labelColor=111111)](https://github.com/NavyaManoharan07?tab=repositories)
+<a href="https://github.com/NavyaManoharan07">
+<img src="https://img.shields.io/badge/GitHub-Profile-10b981?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<img src="https://img.shields.io/badge/Focus-Software%20Development-0D1117?style=for-the-badge&logo=codeforces&logoColor=10b981" />
+<img src="https://img.shields.io/badge/Interest-Artificial%20Intelligence-0D1117?style=for-the-badge&logo=openai&logoColor=10b981" />
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## `01` — About Me
 
-- 🎓 B.Tech Computer Science and Business Systems student at **Chennai Institute of Technology**.
-- 💻 Interested in Software Development, Full Stack Development and Artificial Intelligence.
-- 🚀 Experienced in developing web applications and integrating AI-powered features.
-- 🧠 Practicing Data Structures and Algorithms using Java.
-- 🏆 Actively participating in hackathons and technical competitions.
-- 🌱 Currently improving my problem-solving and software development skills.
-- 🎯 Aspiring to become a skilled Software Development Engineer.
+```yaml
+name: Navya Manoharan
+education: B.Tech - Computer Science and Business Systems
+college: Chennai Institute of Technology
+interests:
+  - Software Development
+  - Full Stack Development
+  - Artificial Intelligence
+  - Generative AI
+  - Problem Solving
+currently_learning:
+  - Data Structures and Algorithms
+  - Advanced Java
+  - AI-powered Application Development
+goal: Software Development Engineer
+```
+
+I'm a Computer Science and Business Systems student passionate about developing practical software solutions and exploring emerging technologies.
+
+I enjoy transforming ideas into applications, experimenting with AI-powered features, and continuously improving my development and problem-solving skills.
 
 ---
 
-## 🛠️ Technical Skills
+## `02` — Tech Stack
+
+<div align="center">
 
 ### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,js" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" />
 
 ### Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=dark" />
 
 ### Backend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django,flask" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask&theme=dark" />
 
 ### Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
-</p>
 
-### AI / Machine Learning
-<p>
-  <img src="https://skillicons.dev/icons?i=python,opencv" />
-  <img src="https://img.shields.io/badge/Generative_AI-00C896?style=for-the-badge&logo=google-gemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-1F6FEB?style=for-the-badge&logo=databricks&logoColor=white" />
-</p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark" />
 
-### Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,firebase,vercel" />
-</p>
+### AI & Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,firebase,vercel&theme=dark" />
+
+<img src="https://img.shields.io/badge/Generative%20AI-Exploring-064e3b?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG-Exploring-064e3b?style=flat-square" />
+<img src="https://img.shields.io/badge/OCR-Tesseract-064e3b?style=flat-square" />
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## `03` — Featured Projects
 
-### 1. EventSphere AI
+<div align="center">
+
+<a href="https://github.com/NavyaManoharan07/EventSphere">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=NavyaManoharan07&repo=EventSphere&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=10B981" />
+</a>
+
+</div>
+
+### ◈ EventSphere AI
 **AI-Powered Event Management Platform**
 
-- Developed an event management platform with event discovery, communities and ticket management.
-- Integrated Google Gemini API for AI-powered functionality.
-- Implemented JWT authentication and Google/LinkedIn OAuth.
-- Integrated QR code generation and payment gateway sandbox functionality.
+- Event discovery, communities and ticket management.
+- AI-powered features using Gemini API.
+- JWT authentication and Google/LinkedIn OAuth.
+- QR code generation and payment gateway sandbox integration.
 
-**Tech Stack:** React, Node.js, Express.js, MongoDB, Gemini API
+`React` `Node.js` `Express` `MongoDB` `Gemini API`
 
-🔗 [View Repository](https://github.com/NavyaManoharan07/EventSphere)
+### ◈ Meditriage AI
+**Intelligent Medical Triage System**
 
----
+- AI-assisted Low, Medium and High priority classification.
+- Medical department recommendation.
+- Explainable AI concepts for transparent predictions.
 
-### 2. Meditriage AI
-**AI-Based Medical Triage and Department Recommendation**
+`Python` `Flask` `React` `Machine Learning` `XAI`
 
-- Designed an AI-assisted triage system to categorize cases into Low, Medium and High priority.
-- Focused on recommending suitable medical departments.
-- Explored Explainable AI approaches to improve transparency.
-
-**Tech Stack:** Python, Flask, React, Machine Learning, Explainable AI
-
----
-
-### 3. FloatChat AI
+### ◈ FloatChat AI
 **AI-Powered Oceanographic Data Exploration**
 
-- Working on an intelligent platform for exploring Argo oceanographic datasets.
-- Designed a Retrieval-Augmented Generation (RAG) approach for scientific data queries.
-- Focused on making oceanographic information easier to understand through interactive visualizations.
+- Exploring Argo oceanographic datasets.
+- RAG-based scientific question answering.
+- Interactive data exploration and visualization.
 
-**Tech Stack:** Python, FastAPI, PostgreSQL, FAISS/ChromaDB, Next.js
+`Python` `FastAPI` `PostgreSQL` `FAISS` `Next.js`
 
----
-
-### 4. Skillsync
+### ◈ Skillsync
 **Where Skills Meet Opportunities**
 
-- Designed a career guidance platform with profile analysis and career recommendations.
-- Includes skill recommendations, internship tracking and AI-based resume evaluation.
-- Explores AI-powered mock interviews and career assistance.
+- AI-based resume analysis and career recommendations.
+- Skill and course recommendations.
+- Internship tracking and mock interview features.
 
-**Tech Stack:** React, Tailwind CSS, Flask, MongoDB, AI APIs
+`React` `Tailwind CSS` `Flask` `MongoDB` `AI`
 
 ---
 
-## 💼 Internship Experience
+## `04` — Experience
 
-**Software Development Intern — Lentera Technologies**
+**Software Development Intern | Lentera Technologies**
 
-- Worked on a Bill Analyser application using React.js and Django.
-- Integrated Tesseract OCR to extract information from uploaded bills.
-- Implemented JWT authentication, protected REST APIs and validation.
+- Developed a Bill Analyser application using React.js and Django.
+- Integrated Tesseract OCR for bill information extraction.
+- Implemented JWT authentication and protected REST APIs.
 - Explored ChromaDB embeddings and similarity search.
 
-**Java Full Stack Development Intern — EduSkills (AICTE)**
+**Java Full Stack Development Intern | EduSkills – AICTE**
 
-- Explored Java full stack application development.
-- Worked with Java, Spring Boot, MySQL, HTML, CSS and JavaScript.
-- Practiced CRUD operations, REST APIs and MVC architecture.
-
----
-
-## 🏆 Achievements
-
-- 🥇 Qualified for the final round of **Devfusion 2.0**, organized by IIT Bombay.
-- 🌍 Selected among the **Top 100 projects globally** in the HackHazard Hackathon through a nine-stage evaluation process.
-- 💡 Participated in technical hackathons and collaborative software development activities.
+- Practiced Java full stack development.
+- Worked with Spring Boot, MySQL and frontend technologies.
+- Explored CRUD operations, REST APIs and MVC architecture.
 
 ---
 
-## 📊 GitHub Analytics
+## `05` — Achievements
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=NavyaManoharan07&show_icons=true&theme=github_dark&hide_border=true&title_color=00C896&icon_color=00C896&text_color=FFFFFF&bg_color=0D1117" />
+<img src="https://img.shields.io/badge/DEVFUSION%202.0-Final%20Round-10b981?style=for-the-badge&logo=hackclub&logoColor=white" />
+<img src="https://img.shields.io/badge/HACKHAZARD-Top%20100-10b981?style=for-the-badge&logo=hackthebox&logoColor=white" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NavyaManoharan07&layout=compact&theme=github_dark&hide_border=true&title_color=00C896&text_color=FFFFFF&bg_color=0D1117" />
+</div>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=NavyaManoharan07&theme=dark&hide_border=true&ring=00C896&fire=00C896&currStreakLabel=00C896&background=0D1117" />
+- 🏆 Qualified for the final round of **Devfusion 2.0**, organized by IIT Bombay.
+- 🌍 Project selected among the **Top 100 globally** in HackHazard after a rigorous nine-stage evaluation process.
+- 💵 Received a **$10 cash reward** in HackHazard.
+
+---
+
+## `06` — GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=NavyaManoharan07&show_icons=true&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=10B981&text_color=E5E7EB&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NavyaManoharan07&layout=compact&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=E5E7EB" />
+
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=NavyaManoharan07&theme=dark&hide_border=true&background=0D1117&ring=10B981&fire=10B981&currStreakLabel=10B981" />
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## `07` — Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NavyaManoharan07&bg_color=0D1117&color=00C896&line=00C896&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=NavyaManoharan07&bg_color=0D1117&color=10B981&line=10B981&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+## `08` — Let's Connect
 
 <div align="center">
 
 <a href="https://github.com/NavyaManoharan07">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<!-- Add your LinkedIn and email links here when ready -->
+<!-- Add your LinkedIn URL and professional email here -->
 
 <br/><br/>
 
-### 💚 Thanks for visiting my profile!
+**Open to learning, collaboration and exciting opportunities.**
 
-*Learning, building and growing — one project at a time.*
+<img src="https://komarev.com/ghpvc/?username=NavyaManoharan07&style=for-the-badge&color=10b981&label=PROFILE+VIEWS" />
 
-<img src="https://komarev.com/ghpvc/?username=NavyaManoharan07&label=Profile%20Views&color=00C896&style=flat" alt="Profile views" />
+<br/>
+
+### "Turning curiosity into code, and ideas into impact." 💚
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:064e3b,100:020617&height=100&section=footer" width="100%" />
 
